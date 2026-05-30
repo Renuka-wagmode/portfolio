@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Renuka Waghmode — Junior Python Full Stack Developer. Django, React, REST APIs, and clean code." />
+  <title>Renuka Waghmode | Python Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== Sticky Glass Navigation ========== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">
+        <span class="brand-accent">R</span>enuka<span class="text-muted">.</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#timeline">Journey</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-accent btn-sm px-3" href="assets/Renuka-Waghmode-Resume.pdf" download>
+              <i class="fas fa-download me-1"></i> Resume
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== Hero Section ========== -->
+  <section id="home" class="hero-section d-flex align-items-center min-vh-100">
+    <div class="hero-glow hero-glow--purple"></div>
+    <div class="hero-glow hero-glow--teal"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 order-2 order-lg-1" data-aos="fade-right" data-aos-duration="800">
+          <p class="hero-greeting mb-2">Hello, I'm</p>
+          <h1 class="hero-title display-3 fw-bold mb-3">
+            Renuka <span class="gradient-text">Waghmode</span>
+          </h1>
+          <p class="hero-hook lead mb-4">
+            Building scalable backends and polished web experiences — one clean commit at a time.
+          </p>
+          <div class="typing-wrapper mb-4">
+            <span class="typing-prefix">I'm a </span>
+            <span id="typedText" class="gradient-text fw-semibold"></span>
+            <span class="typing-cursor">|</span>
+          </div>
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a href="assets/Renuka-Waghmode-Resume.pdf" class="btn btn-accent btn-lg px-4" download>
+              <i class="fas fa-file-arrow-down me-2"></i>Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline-light btn-lg px-4">
+              <i class="fas fa-paper-plane me-2"></i>Get In Touch
+            </a>
+          </div>
+          <div class="social-links d-flex gap-3">
+            <a href="https://github.com/Renuka-wagmode" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/renuka-waghmode-a59378291" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:renukawaghmode83@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5 order-1 order-lg-2 text-center" data-aos="fade-left" data-aos-duration="800">
+          <div class="profile-frame mx-auto">
+            <div class="profile-ring"></div>
+            <img
+              src="assets/profile.png"
+              alt="Renuka Waghmode — Professional headshot"
+              class="profile-img"
+              id="profileImg"
+              width="280"
+              height="280"
+              loading="eager"
+            />
+            <div id="profileFallback" class="profile-fallback d-none">
+              <span>RW</span>
+            </div>
+          </div>
+          <p class="text-muted small mt-3 mb-0">
+            <i class="fas fa-location-dot me-1"></i> Maharashtra, India
+          </p>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== About Me ========== -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+        <div class="title-underline mx-auto"></div>
+      </div>
+
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="about-card glass-card p-4 h-100">
+            <h3 class="h5 mb-3"><i class="fas fa-user-graduate text-accent me-2"></i>Professional Summary</h3>
+            <p class="text-secondary mb-4">
+              Software Development student with hands-on experience in <strong>Python</strong> and <strong>Django</strong>.
+              I build full-stack web applications, manage databases, and develop RESTful APIs. Recently focused on
+              <strong>React.js</strong> and AI/ML fundamentals. Committed to clean, PEP 8–compliant code and academic
+              excellence — <span class="text-accent">9.30 CGPA</span>.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="stat-pill"><i class="fas fa-code me-1"></i> Full Stack</span>
+              <span class="stat-pill"><i class="fas fa-database me-1"></i> REST APIs</span>
+              <span class="stat-pill"><i class="fas fa-brain me-1"></i> AI/ML Basics</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="row g-3">
+            <!-- Languages -->
+            <div class="col-md-6">
+              <div class="skill-card glass-card p-4 h-100">
+                <div class="skill-icon"><i class="fas fa-code"></i></div>
+                <h4 class="h6 mb-3">Languages</h4>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-badge">Python</span>
+                  <span class="skill-badge">JavaScript</span>
+                  <span class="skill-badge">SQL</span>
+                  <span class="skill-badge">Java</span>
+                  <span class="skill-badge">C</span>
+                </div>
+              </div>
+            </div>
+            <!-- Frameworks -->
+            <div class="col-md-6">
+              <div class="skill-card glass-card p-4 h-100">
+                <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+                <h4 class="h6 mb-3">Frameworks</h4>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-badge">Django</span>
+                  <span class="skill-badge">FastAPI</span>
+                  <span class="skill-badge">React.js</span>
+                  <span class="skill-badge">Bootstrap</span>
+                  <span class="skill-badge">Tailwind</span>
+                </div>
+              </div>
+            </div>
+            <!-- Databases -->
+            <div class="col-md-6">
+              <div class="skill-card glass-card p-4 h-100">
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <h4 class="h6 mb-3">Databases</h4>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-badge">PostgreSQL</span>
+                  <span class="skill-badge">MySQL</span>
+                  <span class="skill-badge">SQLite</span>
+                </div>
+              </div>
+            </div>
+            <!-- Tools -->
+            <div class="col-md-6">
+              <div class="skill-card glass-card p-4 h-100">
+                <div class="skill-icon"><i class="fas fa-toolbox"></i></div>
+                <h4 class="h6 mb-3">Tools &amp; More</h4>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="skill-badge">Git/GitHub</span>
+                  <span class="skill-badge">Postman</span>
+                  <span class="skill-badge">Docker</span>
+                  <span class="skill-badge">Pandas</span>
+                  <span class="skill-badge">VS Code</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Projects ========== -->
+  <section id="projects" class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-label">Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="title-underline mx-auto"></div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Smart Task Manager -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <i class="fas fa-tasks project-icon"></i>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="h5 mb-2">Smart Task Manager</h3>
+            <p class="text-secondary small mb-3">
+              Multi-user task system with session-based auth, Django ORM CRUD, and AJAX filtering. API tested with Postman.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mb-4">
+              <span class="tech-tag">Django</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+            <div class="project-actions mt-auto d-flex gap-2">
+              <a href="https://github.com/Renuka-wagmode/smart-task-manager" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-accent flex-fill">
+                <i class="fab fa-github me-1"></i> Code
+              </a>
+              <button class="btn btn-sm btn-muted flex-fill" disabled title="Deploy locally to view demo">
+                <i class="fas fa-external-link-alt me-1"></i> Demo
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Inventory Management -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <i class="fas fa-boxes-stacked project-icon"></i>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="h5 mb-2">Inventory Management System</h3>
+            <p class="text-secondary small mb-3">
+              Full-stack inventory tracking application with modern UI and structured data management workflows.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mb-4">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Full Stack</span>
+            </div>
+            <div class="project-actions mt-auto d-flex gap-2">
+              <a href="https://github.com/Renuka-wagmode/inventory-management-system-project" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-accent flex-fill">
+                <i class="fab fa-github me-1"></i> Code
+              </a>
+              <button class="btn btn-sm btn-muted flex-fill" disabled title="Deploy locally to view demo">
+                <i class="fas fa-external-link-alt me-1"></i> Demo
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Todo Project -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <i class="fas fa-list-check project-icon"></i>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="h5 mb-2">Django Todo Application</h3>
+            <p class="text-secondary small mb-3">
+              Full-stack todo app with registration, login/logout, and complete CRUD — built with Django best practices.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mb-4">
+              <span class="tech-tag">Django</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">SQLite</span>
+            </div>
+            <div class="project-actions mt-auto d-flex gap-2">
+              <a href="https://github.com/Renuka-wagmode/todo-project" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-accent flex-fill">
+                <i class="fab fa-github me-1"></i> Code
+              </a>
+              <button class="btn btn-sm btn-muted flex-fill" disabled title="Deploy locally to view demo">
+                <i class="fas fa-external-link-alt me-1"></i> Demo
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Inventory Project Python -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <i class="fas fa-warehouse project-icon"></i>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="h5 mb-2">Inventory Project</h3>
+            <p class="text-secondary small mb-3">
+              Python-based inventory solution with backend logic for stock tracking and data persistence.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mb-4">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Backend</span>
+            </div>
+            <div class="project-actions mt-auto d-flex gap-2">
+              <a href="https://github.com/Renuka-wagmode/inventory-project" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-accent flex-fill">
+                <i class="fab fa-github me-1"></i> Code
+              </a>
+              <button class="btn btn-sm btn-muted flex-fill" disabled title="Deploy locally to view demo">
+                <i class="fas fa-external-link-alt me-1"></i> Demo
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Weather Analytics -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <i class="fas fa-cloud-sun project-icon"></i>
+              <span class="project-year">2023</span>
+            </div>
+            <h3 class="h5 mb-2">Meteorological Data Insights</h3>
+            <p class="text-secondary small mb-3">
+              Analyzed 7-day weather datasets for climate patterns. Automated trend scripts with Matplotlib visualizations.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mb-4">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NumPy</span>
+            </div>
+            <div class="project-actions mt-auto d-flex gap-2">
+              <a href="https://github.com/Renuka-wagmode" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-accent flex-fill">
+                <i class="fab fa-github me-1"></i> Profile
+              </a>
+              <button class="btn btn-sm btn-muted flex-fill" disabled>
+                <i class="fas fa-chart-line me-1"></i> Analytics
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- React Portfolio -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <i class="fas fa-palette project-icon"></i>
+              <span class="project-year">2023</span>
+            </div>
+            <h3 class="h5 mb-2">Frontend Portfolio &amp; UI</h3>
+            <p class="text-secondary small mb-3">
+              Responsive e-commerce interface with CSS Grid/Flexbox and interactive game logic via event-driven JavaScript.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mb-4">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Tailwind</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <div class="project-actions mt-auto d-flex gap-2">
+              <a href="https://github.com/Renuka-wagmode/portfolio" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-accent flex-fill">
+                <i class="fab fa-github me-1"></i> Code
+              </a>
+              <a href="https://github.com/Renuka-wagmode/demo2" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-accent flex-fill">
+                <i class="fas fa-external-link-alt me-1"></i> Demo
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Experience / Education Timeline ========== -->
+  <section id="timeline" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-label">My Journey</span>
+        <h2 class="section-title">Education &amp; Milestones</h2>
+        <div class="title-underline mx-auto"></div>
+      </div>
+
+      <div class="timeline">
+        <!-- Item 1 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2023 – 2026</span>
+            <h3 class="h5 mb-1">B.Voc in Software Development</h3>
+            <p class="text-accent small mb-2">PIRENS IBMA, Maharashtra</p>
+            <p class="text-secondary small mb-0">
+              Pursuing vocational degree with <strong>9.30 CGPA</strong>. Awarded for Academic Excellence.
+              Focus on full-stack development, databases, and software engineering practices.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2026</span>
+            <h3 class="h5 mb-1">Salesforce Developer Training</h3>
+            <p class="text-accent small mb-2">EXCLER — 30 Hours</p>
+            <p class="text-secondary small mb-0">
+              Completed intensive Salesforce developer training covering platform fundamentals and development workflows.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2024</span>
+            <h3 class="h5 mb-1">Smart Task Manager — Full Stack Project</h3>
+            <p class="text-accent small mb-2">Django · MySQL · AJAX</p>
+            <p class="text-secondary small mb-0">
+              Built multi-user authentication, CRUD engine with Django ORM, and verified API reliability using Postman.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">2023</span>
+            <h3 class="h5 mb-1">Higher Secondary (XII) — Science</h3>
+            <p class="text-accent small mb-2">Pravara Girls English Medium, Maharashtra — 67.8%</p>
+            <p class="text-secondary small mb-0">
+              Completed CBSE Science stream with focus on Physics, Chemistry, and Mathematics (PCM).
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <span class="timeline-date">Certifications</span>
+            <h3 class="h5 mb-1">Continuous Learning</h3>
+            <p class="text-accent small mb-2">Coursera &amp; Specialized Training</p>
+            <ul class="text-secondary small mb-0 ps-3">
+              <li>Python for Data Analysis — Pandas/NumPy (Coursera)</li>
+              <li>SQL Fundamentals — Query optimization</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Contact ========== -->
+  <section id="contact" class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="title-underline mx-auto"></div>
+      </div>
+
+      <div class="row g-5">
+        <!-- Contact info -->
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="contact-info glass-card p-4 h-100">
+            <p class="text-secondary mb-4">
+              Open to internships, junior developer roles, and collaborative projects.
+              Drop a message — I'll get back to you soon.
+            </p>
+            <ul class="list-unstyled contact-list">
+              <li>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:renukawaghmode83@gmail.com">renukawaghmode83@gmail.com</a>
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <a href="tel:+918160440502">+91 81604 40502</a>
+              </li>
+              <li>
+                <i class="fab fa-linkedin-in"></i>
+                <a href="https://www.linkedin.com/in/renuka-waghmode-a59378291" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+              </li>
+              <li>
+                <i class="fab fa-github"></i>
+                <a href="https://github.com/Renuka-wagmode" target="_blank" rel="noopener noreferrer">github.com/Renuka-wagmode</a>
+              </li>
+            </ul>
+            <div class="social-links d-flex gap-3 mt-4">
+              <a href="https://github.com/Renuka-wagmode" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/renuka-waghmode-a59378291" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+              <a href="mailto:renukawaghmode83@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="col-lg-7" data-aos="fade-left">
+          <form id="contactForm" class="contact-form glass-card p-4" novalidate>
+            <!--
+              FORMSPREE SETUP (recommended — no backend needed):
+              1. Sign up at https://formspree.io
+              2. Create a form and replace YOUR_FORM_ID below
+              3. Uncomment the action attribute on this form tag
+            -->
+            <!-- action="https://formspree.io/f/YOUR_FORM_ID" method="POST" -->
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="form-floating-custom">
+                  <input type="text" id="name" name="name" class="form-control" placeholder=" " required autocomplete="name" />
+                  <label for="name">Full Name</label>
+                  <span class="invalid-feedback">Please enter your name.</span>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-floating-custom">
+                  <input type="email" id="email" name="email" class="form-control" placeholder=" " required autocomplete="email" />
+                  <label for="email">Email Address</label>
+                  <span class="invalid-feedback">Please enter a valid email.</span>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-floating-custom">
+                  <input type="text" id="subject" name="subject" class="form-control" placeholder=" " required />
+                  <label for="subject">Subject</label>
+                  <span class="invalid-feedback">Please enter a subject.</span>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-floating-custom">
+                  <textarea id="message" name="message" class="form-control" rows="5" placeholder=" " required></textarea>
+                  <label for="message">Your Message</label>
+                  <span class="invalid-feedback">Please enter your message.</span>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-accent btn-lg w-100" id="submitBtn">
+                  <span class="btn-text"><i class="fas fa-paper-plane me-2"></i>Send Message</span>
+                  <span class="btn-loading d-none"><i class="fas fa-spinner fa-spin me-2"></i>Sending...</span>
+                </button>
+              </div>
+              <div class="col-12">
+                <div id="formAlert" class="alert d-none" role="alert"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer py-4">
+    <div class="container text-center">
+      <p class="mb-1 small text-secondary">
+        &copy; <span id="year"></span> Renuka Waghmode. Crafted with
+        <i class="fas fa-heart text-accent"></i> &amp; clean code.
+      </p>
+      <a href="#home" class="back-to-top small"><i class="fas fa-arrow-up me-1"></i> Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Typed.js -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
